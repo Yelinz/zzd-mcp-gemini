@@ -21,6 +21,13 @@ gemini extensions install https://github.com/Yelinz/zzd-mcp-gemini
 No account, no key. The server is at `https://mcp.zzd.ch/mcp` (streamable HTTP); the same
 endpoint works in any MCP client.
 
+## Skills
+
+Six skills tell Gemini how to answer the common questions with these tools:
+`cheapest-grocery`, `grocery-basket` (a whole shopping list across shops),
+`grocery-price-alert`, `civil-wedding-venue`, `rent-check` and
+`ev-running-cost`. They are in `skills/` and load with the extension.
+
 ## Good to know
 
 - Every result names its source and the date it was read, and links the page on the zzd site.

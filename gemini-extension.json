@@ -1,6 +1,6 @@
 {
   "name": "zzd-swiss-everyday-data",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Swiss grocery prices across Migros, Coop, Lidl, Aldi, Denner and Volg with an opt-in price-drop mail, places for a civil wedding, usual rents by canton, electric car cost per km and map posters. No account needed.",
   "mcpServers": {
     "zzd": {
